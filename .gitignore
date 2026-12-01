@@ -1,6 +1,9 @@
 # Dataset mentah (2,4 GB) — unduh sendiri, lihat README
 data/chicago_crimes.csv
 
+# Event JSON Lines untuk streaming (±40 MB, dibuat ulang oleh scripts/run_streaming.sh)
+data/events/
+
 # File checksum dari `hdfs dfs -getmerge`
 *.crc
 
