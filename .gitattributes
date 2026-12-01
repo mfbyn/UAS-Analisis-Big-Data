@@ -1,0 +1,5 @@
+# Skrip dan konfigurasi harus ber-akhiran baris LF agar berjalan di bash/Docker (Linux/macOS/Windows)
+*.sh   text eol=lf
+*.py   text eol=lf
+*.yml  text eol=lf
+config text eol=lf

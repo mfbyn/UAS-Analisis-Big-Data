@@ -1,0 +1,16 @@
+# Dataset mentah (2,4 GB) — unduh sendiri, lihat README
+data/chicago_crimes.csv
+
+# File checksum dari `hdfs dfs -getmerge`
+*.crc
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Status internal Claude Code (dibuat otomatis, bukan bagian proyek)
+.claude/
+
+# Word lock file
+~$*.docx
