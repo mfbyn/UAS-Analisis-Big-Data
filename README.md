@@ -1,6 +1,6 @@
 # UAS Analisis Big Data — Pipeline Chicago Crimes dengan Docker, Hadoop, dan Spark
 
-**Kelas 2024C · Kelompok 1** — Prodi S1 Sains Data, FMIPA, Universitas Negeri Surabaya
+**Kelas 2024C · Kelompok 9** — Prodi S1 Sains Data, FMIPA, Universitas Negeri Surabaya
 
 | Nama | NIM |
 |---|---|
