@@ -108,6 +108,9 @@ jupyter nbconvert --to notebook --execute --inplace notebooks/visualisasi.ipynb
 # 8. (Bonus) Streaming: Kafka → Spark Structured Streaming → Cassandra
 #    (pengiriman event ±2 menit, ditambah start Cassandra, ekspor event, dan 60 dtk tunggu akhir)
 bash scripts/run_streaming.sh        # laju default 2000 event/detik; ubah dengan LAJU=5000
+
+# 9. Alur demo (video/presentasi): klaster, HDFS, MapReduce, job Spark, hasil, Cassandra
+bash scripts/demo.sh                 # berhenti menunggu Enter tiap bagian; JEDA=3 untuk otomatis
 ```
 
 Durasi diukur pada laptop 16 GB RAM dengan memori Docker ±7,4–10 GB.
